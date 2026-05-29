@@ -184,19 +184,16 @@ Implemented JSON save/load functionality using the `json` module.
 
 ## Search Results
 
-
+<img width="461" height="232" alt="search" src="https://github.com/user-attachments/assets/3f3e291d-db89-4201-82fa-1fd44ae2ba21" />
 
 ---
 
 ## Statistics
 
-(Paste screenshot here)
+<img width="316" height="221" alt="statistics" src="https://github.com/user-attachments/assets/c322e084-5b37-4492-8f8c-407397d69f65" />
+
 
 ---
-
-<img width="461" height="232" alt="search" src="https://github.com/user-attachments/assets/d6901a1b-1bba-4d4c-859c-37f5d832b3d0" />
-
-
 
 # Future Improvements
 
